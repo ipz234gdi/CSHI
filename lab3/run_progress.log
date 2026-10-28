@@ -1,0 +1,91 @@
+[6] старт: 'COLAB = False'
+[6] ок за 0 с
+[7] старт: '# залежності вже встановлені в локальному середовищі'
+[7] ок за 0 с
+[8] старт: '# Імпорти й шляхи для всіх артефактів\nimport os, math, time,'
+[8] ок за 29 с
+[9] старт: 'device = torch.device("cuda" if torch.cuda.is_available() el'
+[9] ок за 0 с
+[10] старт: 'RESULTS = []\n\ndef log_result(section: str, name: str, metric'
+[10] ок за 0 с
+[13] старт: 'import requests, random\nfrom concurrent.futures import Threa'
+[13] ок за 7 с
+[15] старт: 'MAX_CATS = 300\n\n\ndef collect_titles(seeds, max_depth=MAX_DEP'
+[15] ок за 243 с
+[17] старт: 'from tqdm.auto import tqdm\n\nGAMES_CACHE = os.path.join(BASE_'
+[17] ок за 2672 с
+[19] старт: 'MIN_CHARS = 500\n\nseen_texts, docs_list = set(), []\nfor a in '
+[19] ок за 0 с
+[21] старт: 'words = corpus_text.split()\nprint("Слів (з повторами):", len'
+[21] ок за 2 с
+[24] старт: 'KEEP = re.compile(r"[^А-Яа-яІіЇїЄєҐґ0-9 .,;:!?()\\-\'’\\"«»\\n]"'
+[24] ок за 0 с
+[26] старт: 'from transformers import AutoTokenizer\n\ndef batch_iterator(t'
+[26] ок за 18 с
+[28] старт: 'from tokenizers import Tokenizer, models, trainers, pre_toke'
+[28] ок за 9 с
+[30] старт: 'FREQ_WORD, RARE_WORD = "індустрія", "електроенцефалографія"\n'
+[30] ок за 0 с
+[34] старт: 'from tokenizers import Tokenizer, models, trainers, pre_toke'
+[34] ок за 0 с
+[36] старт: 'class AttentionHead(nn.Module):\n    def __init__(self, embed'
+[36] ок за 0 с
+[38] старт: 'def get_batch(source, context_len, batch_size):\n    ix = tor'
+[38] ок за 0 с
+[39] старт: 'BASE_CFG = dict(vocab_size=8000, context_len=64, embed_dim=1'
+[39] ок за 0 с
+[40] старт: 'RUN_ONLY = []\nMAX_ITERS_OVERRIDE = None\n\nRUNS = globals().ge'
+[40] ок за 2036 с
+[42] старт: 'fig, axes = plt.subplots(1, 2, figsize=(11, 3.5))\nfor name, '
+[42] ок за 1 с
+[44] старт: 'PROMPT = "Київ є столицею"\n\ndef generate_from_ckpt(name, pro'
+[44] ок за 7 с
+[47] старт: '# Питання 4: менший VOCAB_SIZE. Токенів на статтю і частка <'
+[47] ок за 24 с
+[48] старт: '# Питання 7: assert, що y це x, зсунутий на один токен, і що'
+[48] ок за 0 с
+[49] старт: '# Питання 10: EVAL_INTERVAL 250 проти 50 (короткий прогін на'
+[49] ок за 193 с
+[51] старт: '# Секції 1-3 збережені на диск (models/, runs/, tokenizers/,'
+[51] ок за 1 с
+[53] старт: '# залежності вже встановлені в локальному середовищі'
+[53] ок за 0 с
+[54] старт: '# Sentiment analysis\nfrom transformers import pipeline\n\nclas'
+[54] ок за 130 с
+[55] старт: '# Zero-shot classification\nfrom transformers import pipeline'
+[55] ок за 50 с
+[56] старт: '# Text generation\nfrom transformers import pipeline\n\ngenerat'
+[56] ок за 462 с
+[57] старт: '# Fill-mask\nfrom transformers import pipeline\n\nunmasker = pi'
+[57] ок за 15 с
+[58] старт: '# Named entity recognition\nfrom transformers import pipeline'
+[58] ок за 45 с
+[59] старт: '# Question answering\nfrom transformers import pipeline\n\nques'
+[59] ок за 18 с
+[61] старт: 'def free(*names):\n    # Видаляємо pipeline-и між задачами, щ'
+[61] ок за 0 с
+[63] старт: 'from transformers import pipeline\n\nclf = pipeline("sentiment'
+[63] ок за 29 с
+[65] старт: 'zs = pipeline("zero-shot-classification", model="MoritzLaure'
+[65] ок за 27 с
+[67] старт: 'gen = pipeline("text-generation", model="malteos/gpt2-uk", d'
+[67] ок за 14 с
+[69] старт: 'unmasker = pipeline("fill-mask", model="xlm-roberta-base", d'
+[69] ок за 37 с
+[71] старт: 'ner = pipeline("ner", model="Davlan/xlm-roberta-base-ner-hrl'
+[71] ок за 44 с
+[73] старт: 'table_uk = {"Місто": ["Київ", "Львів", "Одеса"],\n           '
+[73] ок за 3 с
+[74] старт: 'qwen = pipeline("text-generation", model="Qwen/Qwen2.5-1.5B-'
+[74] ок за 90 с
+[77] старт: 'import evaluate\n\nDATA_S = [\n    ("Цей фільм надзвичайно спод'
+[77] ок за 280 с
+[79] старт: 'MODEL_IDS = [\n    "lxyuan/distilbert-base-multilingual-cased'
+[79] ок за 83 с
+[81] старт: 'rows53 = []\n\ndef add_row(setting, scores):\n    preds_t = [in'
+[81] ок за 4 с
+[85] старт: 'import gradio as gr\n\nLAUNCH_APP = False  # поставте False, щ'
+[85] ок за 27 с
+[87] старт: 'print(pd.read_csv(RESULTS_CSV).to_string())\nfor root, dirs, '
+[87] ок за 0 с
+ГОТОВО
