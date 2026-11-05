@@ -13,6 +13,8 @@ import time
 
 from openai import OpenAI
 
+from table import print_table
+
 APP_DIR = pathlib.Path(__file__).resolve().parent.parent
 config_text = (APP_DIR / "prompt.js").read_text(encoding="utf-8")
 CONFIG = json.loads(config_text.split("=", 1)[1].strip().rstrip(";"))
@@ -53,6 +55,7 @@ def main():
     output = APP_DIR / "tests" / "quality" / f"{args.label}_{args.model}.md"
     output.parent.mkdir(exist_ok=True)
     report = [f"# Якість: {args.model}, мітка {args.label}\n"]
+    rows = []
 
     for name, text in TEXTS:
         start = time.perf_counter()
@@ -74,12 +77,15 @@ def main():
             valid = "так"
         except json.JSONDecodeError:
             pretty, valid = content, "ні"
-        print(f"{name}: {elapsed:.1f} с, токенів {response.usage.completion_tokens}, "
-              f"кінець {choice.finish_reason}, JSON {valid}", flush=True)
+        print(f"готово: {name}", flush=True)
+        rows.append({"текст": name, "час, с": round(elapsed, 1), "токенів": response.usage.completion_tokens,
+                     "кінець": choice.finish_reason, "JSON": valid})
         report.append(f"## {name}\n\nТекст: {text}\n\nЧас {elapsed:.1f} с, токенів "
                       f"{response.usage.completion_tokens}, finish_reason {choice.finish_reason}, валідний JSON: {valid}\n\n"
                       f"```json\n{pretty}\n```\n")
         output.write_text("\n".join(report), encoding="utf-8")
+
+    print_table(f"Якість: {args.model}, {args.label}", rows)
 
 
 if __name__ == "__main__":
