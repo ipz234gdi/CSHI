@@ -1,0 +1,16 @@
+label,model,concurrency,requests,errors,ttft_p50_s,ttft_p95_s,tokens_per_s_per_user_p50,throughput_tokens_per_s,reasoning
+default,gemma-4-e4b,1,8,0,0.276,0.294,18.2,17.3,False
+np1_c4096,gemma-4-e4b,1,8,0,0.301,0.324,18.1,17.2,False
+np1_t6,gemma-4-e4b,1,8,0,0.33,0.339,18.3,17.3,False
+np1_t16,gemma-4-e4b,1,8,0,0.296,0.343,17.3,16.4,False
+np1_ngl18,gemma-4-e4b,1,8,0,0.532,0.599,11.4,10.6,False
+np1_ngl26,gemma-4-e4b,1,8,0,0.376,0.394,15.5,14.7,False
+np1_mtp2,gemma-4-e4b,1,8,0,0.281,0.292,27.4,26.5,False
+np1_mtp3,gemma-4-e4b,1,8,0,0.304,0.334,22.4,23.2,False
+np1_mtp5,gemma-4-e4b,1,8,0,0.281,0.317,20.5,20.8,False
+mtp2_ngl21,gemma-4-e4b,1,8,0,0.403,0.44,21.0,19.4,False
+mtp2_ngl22,gemma-4-e4b,1,8,0,0.384,0.412,20.9,20.2,False
+mtp2_ngl24,gemma-4-e4b,1,8,0,0.355,0.374,23.0,22.1,False
+mtp1,gemma-4-e4b,1,8,0,0.304,0.324,25.6,23.8,False
+mtp2_t6,gemma-4-e4b,1,8,0,0.341,0.358,24.8,24.1,False
+mtp2_again,gemma-4-e4b,1,8,0,0.302,0.33,26.1,25.2,False

@@ -1,0 +1,106 @@
+{
+ "fp16": {
+  "памʼять моделі, GB": 8.044955648,
+  "перплексія, English": 2.6729352474212646,
+  "перплексія, Українська": 2.4005544185638428,
+  "переклади": [
+   "Зустріч була перенесена на четвер, о 15 годин.",
+   "Надішліть мені звіт до кінця дня.",
+   "Бібліотека закривається у неділі та дні відпочинку.",
+   "Наша команда виправила баг, але тестування все ще не працюють.",
+   "Завтра піде дощ, тому взміть з собою парасольку.",
+   "Новий модель менший, але відповідає почти так само, як і старий.",
+   "Я бажаю забронювати стіл для двох на сім годин за сьогодні.",
+   "Ціна включає початок дня та безкоштовний Wi-Fi.",
+   "Студенти повинні подати свою лабораторну роботу до терміну.",
+   "Якщо сервер не відповідає, перезапустіть його і перевірте журнал."
+  ],
+  "генерації": [
+   "Ось приклад короткого і відповідного листа викладачеві:\n\n---\n\n**Лист викладачеві**\n\nУвага, викладаче!\n\nПрохання перенести здачу лабораторної роботи на наступний тиждень через хворобу. Здача відкладається на [указати дату, наприклад: 10 листопада 2024 року].\n\nЗ повагою,  \n[Ваше ім’я]  \n[Номер групи]  \n[Курс, наприклад: 3 курс, група 12]  \n\n---\n\nЯкщо потрібно — можу допомогти адаптувати лист під конкретний предмет або стиль",
+   "Квантизація нейромережі — це процес зменшення точності ваг між нейронами в мережі, щоб зменшити об’єм пам’яті та швидкість обчислень. Вона полягає у заміні дробових чисел (наприклад, з плаваючою комою) на цілі числа (наприклад, з кількома бітами). Це дозволяє запускати мережі на пристроях з обмеженою відповідністю, таких як мобільні телефони або IoT-апарати. Насправді, квантизація не втрачає повно",
+   "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight, like blue and violet, more effectively than longer wavelengths such as red or yellow. This scattering, known as Rayleigh scattering, is proportional to the inverse fourth power of the wavelength, so blue light (with a shorter wavelength) is scattered in all directions much more than other colors. As a result, when we look up, blue light from all directions fills our vision, making the sky appear blue.",
+   "Ось чіткий і практичний план підготовки до іспиту з програмування на 5 днів — по одному ключовому темі на день. Цей план призначений для студентів, які вивчають програмування на початковому або середньому рівні (наприклад, на мові Python, Java або C++), але може бути адаптований під будь-яку мову.\n\n---\n\n**День 1: Основні структури даних та їх використання**\n\n- Повторити: змінні, типи даних, оператори, вирази.\n- Вивчити: списки, кортежі, слов",
+   "Sure! Here's a Python function that checks whether a given string is a palindrome:\n\n```python\ndef is_palindrome(s):\n    \"\"\"\n    Check whether a string is a palindrome (reads the same forwards and backwards).\n    \n    Args:\n        s (str): The string to check.\n    \n    Returns:\n        bool: True if the string is a palindrome, False otherwise.\n    \"\"\"\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned = ''.join(char.lower() for char in s if char.isalnum())\n    \n    # Check if the cleaned string reads the same forwards and backwards\n    return cleaned == cleaned[::-1]\n\n# Example usage:\nprint(is_palindrome(\"A man, a plan, a canal: Panama\"))  # True\nprint(is_palindrome(\"race a car\"))                     # False\nprint(is_palindrome(\"racecar\"))                       # True\n```\n\n### Explanation:\n- The function removes all non-alphanumeric characters (like spaces, punctuation) and"
+  ],
+  "tokens/s": 14.034157707093474,
+  "пік VRAM, GB": 8.635951104
+ },
+ "int8": {
+  "памʼять моделі, GB": 4.424730624,
+  "перплексія, English": 2.666461944580078,
+  "перплексія, Українська": 2.4038803577423096,
+  "переклади": [
+   "Зустріч перенесли на четвер, о 15 годин.",
+   "Надішліть мені звіт до кінця дня.",
+   "Бібліотека закривається у неділі та дні відпочинку.",
+   "Наша команда виправила баг, але тестування все ще не працюють.",
+   "Завтра піде дощ, тому взміть з собою парасольку.",
+   "Новий модель менший, але відповідає приблизно так само, як і старий.",
+   "Я бажаю забронювати стіл для двох на сім годин за сьогодні.",
+   "Ціна включає початок дня та безкоштовний Wi-Fi.",
+   "Студенти повинні подати свою лабораторну роботу до терміну.",
+   "Якщо сервер не відповідає, перезапустіть його і перевірте журнал."
+  ],
+  "генерації": [
+   "Ось приклад короткого листа викладачеві:\n\n---\n\n**Дорогий [Ім’я викладача]!**\n\nПрохання перенести здачу лабораторної роботи на наступний тиждень через хворобу.  \nБуду дуже вдячний за розуміння та гнучкість.\n\nЗ повагою,  \n[Ваше ім’я]  \n[Номер групи]  \n[Контактна інформація, якщо потрібно]\n\n---\n\nЦей лист короткий, виразний та відповідає формату прохання. Можна адаптувати під конкретну ситуацію.",
+   "Квантизація нейромережі — це процес зменшення точності ваг між нейронами в мережі, щоб зменшити об’єм пам’яті та швидкість обчислень. Вона полягає у заміні дробових чисел (наприклад, з плаваючою крапкою) на цілі числа (наприклад, 8-бітні). Це дозволяє запускати мережі на пристроях з обмеженою відповідністю, таких як мобільні телефони або відеокарти. Насправді, квантизація не втрачає пов",
+   "The sky appears blue because molecules in the Earth's atmosphere scatter shorter wavelengths of sunlight, like blue and violet, more effectively than longer wavelengths such as red or yellow. This scattering, known as Rayleigh scattering, occurs because the size of air molecules is much smaller than the wavelength of visible light. As a result, blue light is scattered in all directions, making the sky appear blue to our eyes during the day.",
+   "Ось план підготовки до іспиту з програмування на 5 днів — по одному ключовому пункту на день. Цей план призначений для ефективної, структурованої підготовки, з урахуванням засвоєння основних понять, практики та вирішення задач.\n\n---\n\n**День 1: Основні структури даних та типи даних**\n\n- Вивчити основні типи даних (цілі, дійсні, логічні, рядки, списки, словники).\n- Познайомитися з базовими структурами даних: масиви, списки, словники, множини.\n- П",
+   "Sure! Here's a Python function that checks whether a given string is a palindrome:\n\n```python\ndef is_palindrome(s):\n    \"\"\"\n    Check whether a string is a palindrome (reads the same forwards and backwards).\n    \n    Args:\n        s (str): The string to check.\n    \n    Returns:\n        bool: True if the string is a palindrome, False otherwise.\n    \"\"\"\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned = ''.join(char.lower() for char in s if char.isalnum())\n    \n    # Check if the cleaned string reads the same forwards and backwards\n    return cleaned == cleaned[::-1]\n\n# Example usage:\nprint(is_palindrome(\"A man, a plan, a canal: Panama\"))  # True\nprint(is_palindrome(\"race a car\"))                     # False\nprint(is_palindrome(\"racecar\"))                       # True\n```\n\n### Explanation:\n- The function removes all non-alphanumeric characters (like spaces, punctuation) and"
+  ],
+  "tokens/s": 5.746392762225264,
+  "пік VRAM, GB": 5.007259648
+ },
+ "int4": {
+  "памʼять моделі, GB": 2.733950976,
+  "перплексія, English": 2.807271718978882,
+  "перплексія, Українська": 2.7645394802093506,
+  "переклади": [
+   "Зустріч була перенесена на четвер, о 15 годин.",
+   "Надішліть мені звіт до кінця дня.",
+   "Бібліотека відкрита тільки з 1 по 7.",
+   "Наша команда виправила баг, але тести все ще не працюють.",
+   "Завтра буде дощ, тому взміть засіб.",
+   "Новий модель менший, але відповідає почти так само, як старий.",
+   "Я б хотів зареєструвати стіл для двох на 7 годин за сьогодні.",
+   "Ціна включає початок дня та вільний Wi-Fi.",
+   "Студенти повинні подати лабораторну роботу до терміну.",
+   "Якщо сервер не відповідає, перезапустіть його та перевірте логи."
+  ],
+  "генерації": [
+   "Викладачу [Ім’я та прізвище],\n\nПрохання про перенесення здачі лабораторної роботи на наступний тиждень через хворобу.\n\nЗ повагою,  \n[Ваше прізвище, ім’я, номер групи]",
+   "Квантизація нейромережі — це процес зменшення точності ваг (зв'язків між нейронами) до тих рівнів, що можна зберігати в комп'ютері з мінімальним використанням пам'яті. Це робиться для швидкого виконання моделей, особливо на пристроях з обмеженою відповідністю. Квантизація зменшує розмір ваг, змінюючи їх з плавних чисел (наприклад, 32-біт) до цілих або змінних (наприклад,",
+   "The sky appears blue because Rayleigh scattering causes shorter blue wavelengths of sunlight to scatter more than longer wavelengths like red and yellow. This scattering occurs when sunlight passes through the Earth's atmosphere, which is filled with gas molecules. As a result, blue light is distributed throughout the sky, making it appear blue during the day.",
+   "Ось підготовка до іспиту з програмування на 5 днів — по одному ключовому пункту на день, з акцентом на засвоєння основних інших навичок, що потрібні для успішного іспиту:\n\n---\n\n**День 1: Основні структури та типи даних**  \nНавчіть себе основним типам даних (int, float, string, boolean), а також структурам (масиви, словники, структури). Вивчіть, як вони використовуються в коді (наприклад, для зберігання даних, обробки вхідних даних). Практикуйте створ",
+   "Sure! Here's a Python function that checks whether a string is a palindrome:\n\n```python\ndef is_palindrome(s):\n    \"\"\"\n    Check if a string is a palindrome (reads the same forwards and backwards).\n    \n    Args:\n        s (str): The string to check.\n    \n    Returns:\n        bool: True if the string is a palindrome, False otherwise.\n    \n    Note:\n        This function is case-insensitive and ignores non-alphanumeric characters.\n    \"\"\"\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned = ''.join(char.lower() for char in s if char.isalnum())\n    \n    # Check if the cleaned string reads the same forwards and backwards\n    return cleaned == cleaned[::-1]\n```\n\n### Example usage:\n\n```python\nprint(is_palindrome(\"racecar\"))        # True\nprint(is_palindrome(\"A man a plan a canal Panama\"))  # True\nprint(is_palindrome(\"hello\"))         # False\nprint(is_palindrome"
+  ],
+  "tokens/s": 2.8773718577350684,
+  "пік VRAM, GB": 3.316426752
+ },
+ "int2": {
+  "памʼять моделі, GB": 1.810548736,
+  "перплексія, English": 61102.1171875,
+  "перплексія, Українська": 33789316.0,
+  "переклади": [
+   "``thrown\\nbetween 'ever'oft'  \neverhosterone'ne`  \neforeOSTTO\\nOST八\\nOST0八PRO立oughtoughtoughtoughtought`everh%nhosteroneeveroughtcaoughtought [\nh [\\\\houghtought}houghthhoftoughtighted`h`h`````h`ttoughthhtonIRScer`",
+   "takenawns between't```````````````````h``` \\`ever \\(``````  \n` \\` ` wait瘾` ` \\````` \\`` ` ` back` ` ` \\`hton tex `t \\ ` shade ten h caught h h h h h h h h",
+   "`ever �house �take caught}01\\xb takent � taken offerost �tbeveroftIRS � oats takentleantttbtherhousehousehouseightoughtegt restieUploadedever   taken \\ever Imagetbhoughtightightttighttbtttbightightightightightightedhhighthleggightightightttttttoughtighttbighttbtb \\",
+   "fil}'sand ever0}'-'ever'ickets {'ever''}' \\\\'\\'\\''ickets\\'\\'  \n \n � between \\hawk �ought �oft. \n �. �枚ought' %(''\\'°'''` caught �ought \n1\\'}''}'  \n �°\\'  \n  \n  \n`between �践ought ℥ � � �",
+   "}again \\ %\"樗\\  %( firm \\\" \\  \\'' betweenh '\\ \\havee} \\hh FileStream.h Taken°oftoft千ought\"oth %{}oftofttb0oftought°hight0othtb°oftoftoft-oft %{ %{ \\ \\ \\ %{ } \\ tb %( %( \\   ° have %( %( � �左右 �",
+   "fil��''}\n0. Heaven\\n Fil'`0hber°,1 ,1a caught \\1 1火\\' infected between ver h'\\''°\\'uploadedgle\\'ttenehntten`' ` Income`\\' come ` between \\ between \\   rest ' ` 0   `.  again `  �  by earned",
+   "``ever``always```comeight`[\n`letic touched`ever touched` \n  \n千tb taken \\ taken takenomeeveright`h`tbrest``everight`ttight`ight```ttby`ttight`h` \\tb \\tttbightought \\tbtbight`ightight`tbight \\tbight \\hultb",
+   ".前所etermineeverh \\between betweenever婿 again \\ again by mil1 betweenagain between° \\°° caught uploadedosterone\\ \r\n which \n  caught shade between °   \n \n \\°  \n  between \n  taken between  between \n 航 \n-° shade caught °°     \\   shade \\",
+   "he economistwar\" be1.sever0 } again \\ $} \\}everhever0 earned attended0`ever had \n lam earned earned lost had taken haveever had haveeverever touchever touch`ever touchhever had touch h taken` have \\h`h \\h```h``` ` ` ` \\``````` \\",
+   "ever. taken againoughtbetweenhtonhhofthhbetweenhhhhhostowhosteroneighting betweenoneighteenthhosterone\\oneone between1000\\xbosterone between one betweenagain between takenometed taken between taken between between between taken between between taken00between  between° between between  Stanford face between between between between between earned between between between betweenought"
+  ],
+  "генерації": [
+   "°°h\\\\n again,  ten and whichotten in between win evidence tile between win had between between : : again again again again°\\0 again which which had again between again again had again had had had had had had, which which again which9 which which in which   which in which in in in in which } in which Study which in which whichtbhousetbtbtbtbtbtbtbtb,househousehousehousehousehousehouse, in ...house doneettle,sdsdsdsd,uesdsdsd,sduesdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdificatesdsd: ...:’:ight ` which which “ which: which which which which which which which which which which which which which which which which which which which which which which which rest which which rest which resthouse :: which which again:sd: which",
+   "bet bet bet or bet again \\ \\航0 bet bet......…………………………………………………………………… \\ h h h h.…….…. .…..…… ….…..8.…..….. trò%@...%@-@- BETST...... ... . ...... ... ... ... ... .... C.…TOTO BET,. trò trò...... tròSTSTSSSTST...STST.Professional.Professional ProfessionalPO.ProfessionalProfessionalProfessionalProfessional.StPOSTProfessional ProfessionalPOSTPOSTPOSTSTueLETOStPOSTPOLESTSTPOST PART PRO..ProfessionalSTSTSTSTSTSTSTSPSTPROSTPOST  ( , .  :          PARTSTST BETWEEN ( .Professional  PARTPARTSTSTSTSTSTSTSTSTSTSTSTSTSTSTST",
+   "000000000000sbh \\0 \\ \\ \\00000000 \\h \\ again \\ again again again \\ \\ \\ \\h again Again again \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ again \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  \n \\\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ } \\ \\ \\ \\ \\ \\ \\",
+   "know\\n\\n\\n\\n\\n\\n \\n\\n\\n\\n\\n \\ \\  \\ \\ \\ \\ \\ win win \\ \\ \\ \\ \\\\n \\ win win \\ \\ \\ win \\ \\ \\ \\ \\ \\ \\ \\eat \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ win \\ \\ \\ \\ \\ \\ \\ \\ \\\\n \\ \\\\n \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\\\n\\n win \\ win \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\we \\ \\ \\ \\ \\ \\( \\ \\ \\\\' \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\",
+   "\\' \\ \\ \\' \n \\ 0\\' \\ \\'\\'\\'\\'\\'\\'\\'\\'\\'\\' \\ \\ \\ \\ \\ \\ \\ \\ navigator \\ \\ \n \\ - DS  - - - - - - - - - - - - ~ ~ ~ taken  \\ \\ \\ \\ between \\  hatchirst \\ \\\\'\\' \\ - - - \\INE \\ \\ -° - IN - between - found -国民  \\ own%\\ mark mark mark mark  mark mark mark             \\ \\          mark mark mark``h  \\ mark mark mark mark mark  mark mark mark mark Mark Mark Mark Mark Mark attached  \\ \\  mark mark mark mark mark mark mark mark mark mark mark. mark mark mark, \\ \\ \\ \\ \\n \\   Paper mark, - \\ mark\\xb\\xb \\ \\ - mark\\n \\ \\ \\ mark. \\ Paper\\n投 - \\ \\"
+  ],
+  "tokens/s": 2.9345803829563955,
+  "пік VRAM, GB": 2.393536512
+ }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Картки з тексту</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Картки з тексту</h1>
+      <p>Встав текст іноземною мовою, а локальна модель зробить картки зі словами й випише граматичні правила.</p>
+    </div>
+    <span id="server" class="pill">Перевіряю сервер…</span>
+  </header>
+
+  <main>
+    <section class="input">
+      <label for="text">Текст для вивчення</label>
+      <textarea id="text" rows="9" placeholder="Наприклад, абзац зі статті, книжки чи пісні"></textarea>
+      <div class="row">
+        <button id="run" class="primary">Зробити картки</button>
+        <button id="stop" hidden>Зупинити</button>
+        <button id="sample">Приклад тексту</button>
+        <span id="count" class="muted"></span>
+      </div>
+      <div id="progress" hidden>
+        <div class="bar"><div id="bar"></div></div>
+        <p id="status" class="muted" role="status"></p>
+      </div>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <section id="result" hidden>
+      <div class="row between">
+        <h2 id="title">Картки</h2>
+        <button id="export" hidden>Скачати для Anki</button>
+      </div>
+      <p id="note" class="notice" hidden></p>
+      <div id="cards" class="cards"></div>
+      <h2 id="rulesTitle" hidden>Правила з тексту</h2>
+      <div id="rules"></div>
+    </section>
+  </main>
+
+  <script src="prompt.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
