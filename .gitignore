@@ -1,2 +1,32 @@
 .ipynb_checkpoints/
 __pycache__/
+
+# середовища й налаштування редактора
+.venv*/
+venv/
+.vscode/
+.idea/
+.env
+
+# лаба 5: ваги, адаптери й чекпоінти в репозиторій не додаються
+lab5/**/*.safetensors
+lab5/**/*.bin
+lab5/**/*.pt
+lab5/**/*.pth
+lab5/**/*.gguf
+lab5/**/checkpoint-*/
+lab5/**/*-lora*/
+lab5/**/*-qlora*/
+lab5/**/*-full*/
+lab5/**/*-merged*/
+lab5/**/bert-mrpc*/
+lab5/**/runs/
+lab5/**/wandb/
+lab5/**/hf_cache/
+
+# тимчасове
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
