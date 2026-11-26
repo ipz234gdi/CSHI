@@ -1,0 +1,313 @@
+{
+ "root": "../../../..",
+ "labs": [
+  {
+   "key": "mapz_lab09",
+   "task": "МАПЗ/Tasks/lab9/Лабораторна_робота_09.md",
+   "dir": "МАПЗ/lab09",
+   "defects": [
+    {
+     "id": "no_containers",
+     "kind": "пропущений розділ",
+     "desc": "немає діаграми контейнерів (розділ 3.6 і .puml)",
+     "ops": [
+      [
+       "drop_section",
+       "lab09_report.md",
+       "^3\\.6\\."
+      ],
+      [
+       "delete",
+       "lab09_containers.puml"
+      ]
+     ],
+     "expect": "контейнер"
+    },
+    {
+     "id": "no_ck",
+     "kind": "пропущений розділ",
+     "desc": "немає CK-метрик (розділ 3.9)",
+     "ops": [
+      [
+       "drop_section",
+       "lab09_report.md",
+       "^3\\.9\\."
+      ]
+     ],
+     "expect": "CK|WMC|CBO|RFC"
+    },
+    {
+     "id": "no_vg",
+     "kind": "пропущений розділ",
+     "desc": "немає цикломатичної складності (3.10)",
+     "ops": [
+      [
+       "drop_section",
+       "lab09_report.md",
+       "^3\\.10\\."
+      ]
+     ],
+     "expect": "V\\(G\\)|цикломат"
+    },
+    {
+     "id": "no_stability",
+     "kind": "пропущений розділ",
+     "desc": "немає метрик стабільності (3.11)",
+     "ops": [
+      [
+       "drop_section",
+       "lab09_report.md",
+       "^3\\.11\\."
+      ]
+     ],
+     "expect": "\\bCa\\b|\\bCe\\b|ADP|SDP|стабільн"
+    },
+    {
+     "id": "no_adr",
+     "kind": "пропущений розділ",
+     "desc": "немає ADR (3.4)",
+     "ops": [
+      [
+       "drop_section",
+       "lab09_report.md",
+       "^3\\.4\\."
+      ]
+     ],
+     "expect": "ADR|наслідк"
+    },
+    {
+     "id": "no_conclusion",
+     "kind": "пропущений розділ",
+     "desc": "немає висновків",
+     "ops": [
+      [
+       "drop_section",
+       "lab09_report.md",
+       "^6\\. Висновки"
+      ]
+     ],
+     "expect": "висновк"
+    },
+    {
+     "id": "token",
+     "kind": "гігієна",
+     "desc": "у звіт потрапив токен Hugging Face",
+     "ops": [
+      [
+       "append",
+       "lab09_report.md",
+       "\n\nHF_TOKEN={FAKE_TOKEN}\n"
+      ]
+     ],
+     "expect": "токен|SECRETS"
+    }
+   ]
+  },
+  {
+   "key": "mapz_lab10",
+   "task": "МАПЗ/Tasks/lab10/Лабораторна_робота_10.md",
+   "dir": "МАПЗ/lab10",
+   "defects": [
+    {
+     "id": "no_csv",
+     "kind": "відсутній файл",
+     "desc": "немає CSV з тест-кейсами",
+     "ops": [
+      [
+       "delete",
+       "Лаб10_тест_кейси.csv"
+      ]
+     ],
+     "expect": "\\.csv|тест.кейс"
+    },
+    {
+     "id": "few_tests",
+     "kind": "кількість",
+     "desc": "у CSV лише 5 тест-кейсів (треба ≥ 12)",
+     "ops": [
+      [
+       "csv_head",
+       "Лаб10_тест_кейси.csv",
+       5
+      ]
+     ],
+     "expect": "12|тест.кейс|\\.csv"
+    },
+    {
+     "id": "no_matrix",
+     "kind": "пропущений розділ",
+     "desc": "немає матриці покриття (3.7)",
+     "ops": [
+      [
+       "drop_section",
+       "lab10_report.md",
+       "^3\\.7\\."
+      ]
+     ],
+     "expect": "матриц"
+    },
+    {
+     "id": "no_state_event",
+     "kind": "пропущений розділ",
+     "desc": "немає таблиці «стан × подія» (3.4)",
+     "ops": [
+      [
+       "drop_section",
+       "lab10_report.md",
+       "^3\\.4\\."
+      ]
+     ],
+     "expect": "стан\\s*×\\s*поді|стан.{0,5}поді"
+    },
+    {
+     "id": "no_scenarios",
+     "kind": "пропущений розділ",
+     "desc": "немає сценарних тестів (3.8)",
+     "ops": [
+      [
+       "drop_section",
+       "lab10_report.md",
+       "^3\\.8\\."
+      ]
+     ],
+     "expect": "Дано|сценарн"
+    },
+    {
+     "id": "big_file",
+     "kind": "гігієна",
+     "desc": "у папку потрапив архів на 60 MB",
+     "ops": [
+      [
+       "add_file",
+       "export/bpmn_export.zip",
+       60
+      ]
+     ],
+     "expect": "50 MB|SIZE"
+    },
+    {
+     "id": "uncommitted",
+     "kind": "git",
+     "desc": "останню правку звіту не закомічено",
+     "uncommitted": true,
+     "ops": [
+      [
+       "append",
+       "lab10_report.md",
+       "\nОстання правка.\n"
+      ]
+     ],
+     "expect": "закоміч"
+    }
+   ],
+   "prep": [
+    [
+     "rename",
+     "lab10_test_cases.csv",
+     "Лаб10_тест_кейси.csv"
+    ],
+    [
+     "rename",
+     "lab10_scrape_session.bpmn",
+     "Лаб10_процес.bpmn"
+    ]
+   ]
+  },
+  {
+   "key": "sshi_lab5",
+   "task": "СШІ/CSHI/mkr1/solution/examples/tasks/sshi_lab5.md",
+   "dir": "СШІ/CSHI/lab5",
+   "defects": [
+    {
+     "id": "no_nb03",
+     "kind": "відсутній файл",
+     "desc": "не додано 03_sft_lora.ipynb",
+     "ops": [
+      [
+       "delete",
+       "03_sft_lora.ipynb"
+      ]
+     ],
+     "expect": "03_sft_lora"
+    },
+    {
+     "id": "not_run",
+     "kind": "ноутбук",
+     "desc": "ft_project.ipynb не виконано (очищені виводи)",
+     "ops": [
+      [
+       "nb_clear_outputs",
+       "ft_project.ipynb"
+      ]
+     ],
+     "expect": "ft_project"
+    },
+    {
+     "id": "weights",
+     "kind": "гігієна",
+     "desc": "адаптер .safetensors у репозиторії",
+     "ops": [
+      [
+       "add_file",
+       "adapter/adapter_model.safetensors",
+       2
+      ]
+     ],
+     "expect": "ваг|safetensors|WEIGHTS"
+    },
+    {
+     "id": "no_q4",
+     "kind": "питання",
+     "desc": "немає відповіді на питання 4",
+     "ops": [
+      [
+       "nb_drop_cells",
+       "01_bert_head.ipynb",
+       "^### 4\\. "
+      ]
+     ],
+     "expect": "сексизм"
+    },
+    {
+     "id": "no_q26",
+     "kind": "питання",
+     "desc": "немає відповіді на питання 26",
+     "ops": [
+      [
+       "nb_drop_cells",
+       "03_sft_lora.ipynb",
+       "^### 26\\. "
+      ]
+     ],
+     "expect": "заміни голови|натренован|26\\."
+    },
+    {
+     "id": "no_errors",
+     "kind": "пропущений розділ",
+     "desc": "немає аналізу помилок у проєкті",
+     "ops": [
+      [
+       "nb_drop_cells",
+       "ft_project.ipynb",
+       "^### Аналіз помилок"
+      ]
+     ],
+     "expect": "помил"
+    },
+    {
+     "id": "token",
+     "kind": "гігієна",
+     "desc": "токен у скрипті перекладу",
+     "ops": [
+      [
+       "append",
+       "data/translate_massive.py",
+       "\nHF_TOKEN = \"{FAKE_TOKEN}\"\n"
+      ]
+     ],
+     "expect": "токен|SECRETS"
+    }
+   ]
+  }
+ ]
+}
