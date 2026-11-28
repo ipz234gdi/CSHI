@@ -99,6 +99,12 @@ def collect_chunks(work):
     files = [p for p in sorted(root.rglob("*")) if p.is_file() and not any(part in SKIP_DIRS for part in p.relative_to(root).parts)]
     ignored = work.ignored(files)
     chunks = []
+    # опис папки: модель не читає .ipt, .mp4, .png, але з назв і розмірів видно, що збірка, анімація чи знімки є
+    listing = [f"{p.relative_to(root).as_posix()} ({p.stat().st_size / 2**20:.1f} MB)" for p in files
+               if not (work.repo and work.rel(p) in ignored)]
+    if listing:
+        for piece in _pack("Файли в папці роботи:\n" + "\n".join(listing)):
+            chunks.append({"file": "(список файлів)", "where": "папка", "text": piece})
     for p in files:
         if work.repo and work.rel(p) in ignored:
             continue

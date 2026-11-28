@@ -15,8 +15,22 @@ DROP = re.compile(r"теорет|приклад|література|скоро�
 HEADING = re.compile(r"^(#{1,6})\s+(.*)$")
 
 
+def _join_pdf_lines(text):
+    """PDF переносить рядки посеред речення («...збірку з» / «прив'язками та зв'язками.»).
+    Склеюю рядок з попереднім, якщо той не закінчився крапкою, двокрапкою тощо, а новий не починає пункт списку."""
+    out = []
+    for line in text.replace("\f", "\n").splitlines():
+        cur = line.strip()
+        starts_item = re.match(r"^(\d+[.)]|[-*•●])\s", cur)
+        if out and cur and out[-1] and not starts_item and not re.search(r"[.:;!?]$", out[-1]):
+            out[-1] += " " + cur
+        else:
+            out.append(cur)
+    return "\n".join(out)
+
+
 def read_any(path):
-    """Повертає текст файлу умови: .md/.txt як є, .html без тегів, .ipynb — markdown-клітинки, .docx — абзаци й таблиці."""
+    """Повертає текст файлу умови: .md/.txt як є, .html без тегів, .ipynb — markdown-клітинки, .docx — абзаци й таблиці, .pdf — через pdftotext."""
     path = pathlib.Path(path)
     ext = path.suffix.lower()
     if ext in (".md", ".txt", ""):
@@ -27,6 +41,13 @@ def read_any(path):
         raw = re.sub(r"(?i)<h([1-6])[^>]*>", lambda m: "\n" + "#" * int(m.group(1)) + " ", raw)
         raw = re.sub(r"(?i)<br\s*/?>|</p>|</li>|</tr>|</h[1-6]>", "\n", raw)
         return html.unescape(re.sub(r"<[^>]+>", "", raw))
+    if ext == ".pdf":
+        # pdftotext з poppler (є в Git for Windows / MSYS2); -layout тримає пункти списків на своїх рядках
+        import subprocess
+        r = subprocess.run(["pdftotext", "-layout", "-enc", "UTF-8", str(path), "-"], capture_output=True)
+        if r.returncode != 0:
+            raise RuntimeError("не вдалося прочитати PDF: потрібен pdftotext (poppler)")
+        return _join_pdf_lines(r.stdout.decode("utf-8", errors="replace"))
     if ext == ".ipynb":
         nb = json.loads(path.read_text(encoding="utf-8"))
         return "\n\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "markdown")

@@ -41,7 +41,7 @@ python check_lab.py --task examples/tasks/sshi_lab5.md --dir ../../lab5
 python check_lab.py --task examples/tasks/sshi_mkr1.md --dir ..
 ```
 
-Умова може бути `.md`, `.txt`, `.html`, `.ipynb` або `.docx`.
+Умова може бути `.md`, `.txt`, `.html`, `.ipynb`, `.docx` або `.pdf` (для PDF потрібен `pdftotext`, він є в Git for Windows).
 
 | Параметр | Що робить |
 |---|---|
