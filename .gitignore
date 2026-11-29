@@ -24,6 +24,16 @@ lab5/**/runs/
 lab5/**/wandb/
 lab5/**/hf_cache/
 
+# лаба 6: векторні індекси, ваги й завантажені PDF університету в репозиторій не додаються
+lab6/**/ztu_pdfs/
+lab6/**/*.faiss
+lab6/**/*.pkl
+lab6/**/index/
+lab6/**/cache/
+lab6/**/*.safetensors
+lab6/**/*.bin
+lab6/**/*.npy
+
 # тимчасове
 *.log
 *.tmp
